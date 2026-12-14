@@ -1,0 +1,15 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Debug and log files
+nano_debug.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
